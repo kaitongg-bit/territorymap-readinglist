@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local takeaway backup (machine-specific)
+takeaways.json
+
+# --- Personal / draft documents (不上传到 GitHub；文献内容已在 territorymap.jsx / 网页里) ---
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+# Word 临时锁文件
+~$*
+
+# macOS
+.DS_Store
